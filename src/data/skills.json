@@ -1,0 +1,52 @@
+{
+    "skills": [
+        {
+            "name": "React",
+            "nivel": "Intermedio",
+            "icono": "bi bi-atom"
+        },
+
+        {
+            "name": "Laravel",
+            "nivel": "Intermedio",
+            "icono": "bi bi-filetype-php"
+        },
+
+        {
+            "name": "Nest JS",
+            "nivel": "Intermedio",
+            "icono": "bi bi-diagram-3"
+        },
+
+        {
+            "name": "ERP Odoo",
+            "nivel": "Intermedio",
+            "icono": "bi bi-filetype-py"
+        },
+
+
+        {
+            "name": "Mysql",
+            "nivel": "Intermedio",
+            "icono": "bi bi-database"
+        },
+
+        {
+            "name": "Postgresql",
+            "nivel": "Intermedio",
+            "icono": "bi bi-database-gear"
+        },
+
+        {
+            "name": "Docker",
+            "nivel": "Intermedio",
+            "icono": "bi bi-boxes"
+        },
+
+        {
+            "name": "Linux (Debian, Ubuntu, Manjaro)",
+            "nivel": "Intermedio",
+            "icono": "bi bi-tux"
+        }
+    ]
+}
